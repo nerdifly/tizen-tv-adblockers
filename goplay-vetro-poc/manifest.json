@@ -1,0 +1,11 @@
+{
+  "id": "goplay-poc",
+  "name": "Play (GoPlay) ad blocker",
+  "version": "0.2.10",
+  "apiVersion": 1,
+  "description": "Blocks ads in the Play (GoPlay) app on Samsung Tizen TVs.",
+  "author": "nerdifly",
+  "permissions": ["exec"],
+  "ui": { "label": "Play ad blocker" },
+  "intercepts": [{ "appId": "v5nL9eupWh.GoPlay", "label": "Play" }]
+}
