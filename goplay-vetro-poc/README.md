@@ -22,10 +22,14 @@ filtering happens on the TV. Nothing is sent to an external service.
 
 ## Requirements
 
-- A Samsung Tizen TV
-- Vetro 0.7.0 or newer, installed and set up as the launcher
+- A Samsung Tizen TV with root access
+- Vetro 0.7.0 or newer, installed with its root integration and set up as the
+  launcher
 - Developer mode enabled in Vetro Shards
 - The Play (GoPlay) app installed
+
+Root is required: Vetro needs it for the launcher, and this Shard uses the
+`exec` permission to start Play in debug mode so it can attach to it.
 
 ## Install
 
