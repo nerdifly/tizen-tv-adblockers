@@ -29,7 +29,8 @@ filtering happens on the TV. Nothing is sent to an external service.
 
 ## Install
 
-1. Download the latest `goplay-vetro-poc-0.2.10.vplugin` from Releases.
+1. Download `goplay-vetro-poc-0.2.10.vplugin` from
+   [Releases](https://github.com/nerdifly/tizen-tv-adblockers/releases).
 2. Open Vetro Shards, enable Developer mode, and install the file.
 3. Turn the Shard on.
 4. Open Play from the Vetro launcher tile.

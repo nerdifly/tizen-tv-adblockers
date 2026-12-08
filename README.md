@@ -33,7 +33,8 @@ next. VRT MAX may follow.
 
 ## Install
 
-1. Open the [Releases](../../releases) page and download the latest `.vplugin`.
+1. Open the [Releases](https://github.com/nerdifly/tizen-tv-adblockers/releases)
+   page and download the latest `.vplugin`.
 2. In Vetro Shards, enable Developer mode and install the file.
 3. Turn the Shard on.
 4. Launch the app from the Vetro launcher tile, not from the TV app list.
