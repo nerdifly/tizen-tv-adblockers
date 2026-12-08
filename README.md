@@ -26,13 +26,14 @@ next. VRT MAX may follow.
 
 ## Requirements
 
-- A Samsung Tizen TV with root access
-- Vetro 0.7.0 or newer, installed with its root integration and set up as the
-  launcher
+- A Samsung Tizen TV whose firmware supports root access
+- Vetro 0.7.0 or newer, set up as the launcher
 - Developer mode enabled in Vetro Shards
 - The streaming app you want to clean up installed on the TV
 
-Root is required for two reasons: Vetro needs it to replace Samsung's Home
+Root support depends on the TV model and firmware. Some recent firmware, such
+as Tizen 10, currently blocks the method Vetro uses. Root is required for two
+reasons: Vetro needs it to replace Samsung's Home
 screen and hand apps to Shards, and each Shard uses the `exec` permission to
 start its app in debug mode so it can attach to it. Without root, Vetro can
 still show diagnostics, but the blockers cannot work.
