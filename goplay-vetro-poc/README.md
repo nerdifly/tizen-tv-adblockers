@@ -27,10 +27,10 @@ filtering happens on the TV. Nothing is sent to an external service.
 - Developer mode enabled in Vetro Shards
 - The Play (GoPlay) app installed
 
-Root support depends on the TV model and firmware. Some recent firmware, such
-as Tizen 10, currently blocks the method Vetro uses. Root is required: Vetro
-needs it for the launcher, and this Shard uses the `exec` permission to start
-Play in debug mode so it can attach to it.
+Whether a TV can be rooted depends on its model and firmware. Check
+[Vetro's compatibility list](https://github.com/andrearicci93/vetro#compatibility)
+for your TV. Root is required: Vetro needs it for the launcher, and this Shard
+uses the `exec` permission to start Play in debug mode so it can attach to it.
 
 ## Install
 

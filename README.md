@@ -31,9 +31,10 @@ next. VRT MAX may follow.
 - Developer mode enabled in Vetro Shards
 - The streaming app you want to clean up installed on the TV
 
-Root support depends on the TV model and firmware. Some recent firmware, such
-as Tizen 10, currently blocks the method Vetro uses. Root is required for two
-reasons: Vetro needs it to replace Samsung's Home
+Whether a TV can be rooted depends on its model and firmware. Check
+[Vetro's compatibility list](https://github.com/andrearicci93/vetro#compatibility)
+for your TV. Root is required for two reasons: Vetro needs it to replace
+Samsung's Home
 screen and hand apps to Shards, and each Shard uses the `exec` permission to
 start its app in debug mode so it can attach to it. Without root, Vetro can
 still show diagnostics, but the blockers cannot work.
